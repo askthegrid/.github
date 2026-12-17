@@ -16,7 +16,7 @@ Open the [ERCOT real-time price dataset](https://askthegrid.com/catalog/ercot_pr
 
 ## Build with Ask the Grid
 
-Use the [API](https://askthegrid.com/developers) to bring market data into your own application, or connect an assistant through our [Model Context Protocol server](https://github.com/parisi-labs/askthegrid-mcp).
+Use the [API](https://askthegrid.com/developers) to bring market data into your own application, or connect an assistant through our [Model Context Protocol server](https://github.com/askthegrid/askthegrid-mcp).
 
 ```text
 https://mcp.askthegrid.com/v1/global
